@@ -25,7 +25,9 @@ const API_BY_PATH = {
 const SIDE_ENDPOINTS = new Set([]);
 
 const decode = (buf, encoding) => {
-  const decoder = DECODERS[encoding];
+  const decoder = Object.hasOwn(DECODERS, encoding)
+    ? DECODERS[encoding]
+    : undefined;
   const text = (decoder ? decoder(buf) : buf).toString("utf8");
   return text.startsWith("{") ? JSON.parse(text) : null;
 };

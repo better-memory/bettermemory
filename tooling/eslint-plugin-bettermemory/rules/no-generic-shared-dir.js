@@ -1,4 +1,4 @@
-const BANNED_DIR = /\/src\/(?:.*\/)?(?:lib|utils|helpers|shared|common)\//;
+const BANNED_DIR = /\/(?:lib|utils|helpers|shared|common)\//;
 const BANNED_FILE = /\/(?:utils|helpers)\.tsx?$/;
 
 export const noGenericSharedDir = {
@@ -18,7 +18,11 @@ export const noGenericSharedDir = {
     return {
       Program(node) {
         const file = context.filename.replace(/\\/g, "/");
-        if (BANNED_DIR.test(file) || BANNED_FILE.test(file))
+        const underSrc = file.indexOf("/src/");
+        if (
+          (underSrc !== -1 && BANNED_DIR.test(file.slice(underSrc + 4))) ||
+          BANNED_FILE.test(file)
+        )
           context.report({ node, messageId: "genericDir" });
       },
     };
