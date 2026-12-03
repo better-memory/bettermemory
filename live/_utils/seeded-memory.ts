@@ -2,7 +2,12 @@ import { mkdirSync, mkdtempSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 
-import { type BetterMemory, betterMemory, fs, userProfile } from "bettermemory";
+import {
+  type BetterMemory,
+  betterMemory,
+  fs,
+  userProfile,
+} from "@bettermemory/core";
 
 export const seededMemory = (): BetterMemory => {
   const root = mkdtempSync(join(tmpdir(), "bettermemory-live-"));

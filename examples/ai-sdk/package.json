@@ -9,6 +9,6 @@
   "dependencies": {
     "@ai-sdk/openai": "4.0.125",
     "ai": "7.0.184",
-    "bettermemory": "workspace:*"
+    "@bettermemory/core": "workspace:*"
   }
 }

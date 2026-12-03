@@ -1,4 +1,4 @@
-import { type Logger } from "bettermemory";
+import { type Logger } from "@bettermemory/core";
 
 const write = (...parts: unknown[]): void => {
   process.stderr.write(`${parts.map(String).join(" ")}\n`);

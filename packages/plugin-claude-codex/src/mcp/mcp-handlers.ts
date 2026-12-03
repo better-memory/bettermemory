@@ -5,7 +5,7 @@ import {
   type MemorySession,
   ok,
   type Result,
-} from "bettermemory";
+} from "@bettermemory/core";
 
 import { type Dialect, dialects, type PluginEnv } from "../memory/dialects.ts";
 import { type OpenedMemory, openMemory } from "../memory/open-memory.ts";

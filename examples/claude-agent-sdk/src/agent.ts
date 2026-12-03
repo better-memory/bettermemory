@@ -2,9 +2,9 @@ import { argv, stdout } from "node:process";
 import { fileURLToPath } from "node:url";
 
 import { query } from "@anthropic-ai/claude-agent-sdk";
-import { type BetterMemory, betterMemory, fs } from "bettermemory";
-import { withMemory } from "bettermemory/claude-agent-sdk";
-import { openclaw } from "bettermemory/openclaw";
+import { type BetterMemory, betterMemory, fs } from "@bettermemory/core";
+import { withMemory } from "@bettermemory/core/claude-agent-sdk";
+import { openclaw } from "@bettermemory/core/openclaw";
 
 export const ask = async (
   memory: BetterMemory,

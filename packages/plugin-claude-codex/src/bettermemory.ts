@@ -2,7 +2,7 @@ import { readFileSync } from "node:fs";
 import { homedir } from "node:os";
 import { parseArgs } from "node:util";
 
-import { err, fromThrowable, InvalidInputError, ok } from "bettermemory";
+import { err, fromThrowable, InvalidInputError, ok } from "@bettermemory/core";
 import { z } from "zod";
 
 import { runHook } from "./hook/run-hook.ts";

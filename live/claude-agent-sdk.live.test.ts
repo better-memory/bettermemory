@@ -1,5 +1,5 @@
 import { query } from "@anthropic-ai/claude-agent-sdk";
-import { withMemory } from "bettermemory/claude-agent-sdk";
+import { withMemory } from "@bettermemory/core/claude-agent-sdk";
 import { describe, expect, it } from "vitest";
 
 import { seededMemory } from "./_utils/seeded-memory.ts";

@@ -59,7 +59,7 @@ ruleTester.run("layer-imports", layerImports, {
     ),
     bad(
       preset,
-      `import { withMemory } from "bettermemory/ai-sdk";`,
+      `import { withMemory } from "@bettermemory/core/ai-sdk";`,
       "pluginImportsAdapter",
     ),
     bad(
@@ -74,7 +74,7 @@ ruleTester.run("layer-imports", layerImports, {
     ),
     bad(
       adapter,
-      `import { openclaw } from "bettermemory/openclaw";`,
+      `import { openclaw } from "@bettermemory/core/openclaw";`,
       "adapterImportsPlugin",
     ),
   ],

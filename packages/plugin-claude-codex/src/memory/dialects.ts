@@ -1,6 +1,6 @@
 import { join } from "node:path";
 
-import { type TranscriptSource } from "bettermemory";
+import { type TranscriptSource } from "@bettermemory/core";
 
 import { claudeCodeTranscripts } from "../transcripts/claude-code-transcripts.ts";
 import { codexTranscripts } from "../transcripts/codex-transcripts.ts";

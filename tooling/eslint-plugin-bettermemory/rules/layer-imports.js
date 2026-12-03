@@ -3,9 +3,9 @@ import { dirname, resolve } from "node:path";
 
 const SRC = "/packages/bettermemory/src/";
 const SDK = /^(ai|openai)(\/|$)|^@(ai-sdk|anthropic-ai|openai)\//;
-const PRESET_SUBPATH = /^bettermemory\/(openclaw|hermes)$/;
+const PRESET_SUBPATH = /^@bettermemory\/core\/(openclaw|hermes)$/;
 const ADAPTER_SUBPATH =
-  /^bettermemory\/(ai-sdk|claude-agent-sdk|openai-agents)$/;
+  /^@bettermemory\/core\/(ai-sdk|claude-agent-sdk|openai-agents)$/;
 
 const posix = (path) => path.replace(/\\/g, "/");
 

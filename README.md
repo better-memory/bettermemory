@@ -16,7 +16,7 @@
   ·
   <a href="https://github.com/better-memory/bettermemory">GitHub</a>
   ·
-  <a href="https://www.npmjs.com/package/bettermemory">npm</a>
+  <a href="https://www.npmjs.com/package/@bettermemory/core">npm</a>
   ·
   <a href="https://github.com/better-memory/bettermemory/tree/main/examples">Examples</a>
 </p>
@@ -24,7 +24,7 @@
 <p align="center">
   <a href="https://github.com/better-memory/bettermemory/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-3f7a52" alt="MIT license"></a>
   <a href="https://github.com/better-memory/bettermemory/actions/workflows/ci.yml"><img src="https://github.com/better-memory/bettermemory/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-  <a href="https://www.npmjs.com/package/bettermemory"><img src="https://img.shields.io/npm/v/bettermemory?color=3f7a52&label=npm" alt="npm version"></a>
+  <a href="https://www.npmjs.com/package/@bettermemory/core"><img src="https://img.shields.io/npm/v/@bettermemory/core?color=3f7a52&label=npm" alt="npm version"></a>
 </p>
 
 ## Why bettermemory
@@ -40,17 +40,17 @@ Before: your agent forgets everything when the session ends. After: it reads `SO
 ## Quickstart
 
 ```bash
-npm install bettermemory ai @ai-sdk/openai
+npm install @bettermemory/core ai @ai-sdk/openai
 ```
 
 ```ts
 import { openai } from "@ai-sdk/openai";
 import { ToolLoopAgent } from "ai";
-import { betterMemory } from "bettermemory";
-import { withMemory } from "bettermemory/ai-sdk";
-import { openclaw } from "bettermemory/openclaw";
+import { betterMemory } from "@bettermemory/core";
+import { withMemory } from "@bettermemory/core/ai-sdk";
+import { openclaw } from "@bettermemory/core/openclaw";
 
-// or hermes() from "bettermemory/hermes"
+// or hermes() from "@bettermemory/core/hermes"
 const memory = betterMemory({ plugins: [openclaw()] });
 
 // one withMemory per session: each run is a new one
@@ -76,14 +76,14 @@ Everything lives in `./.bettermemory/`, past messages included, so add it to `.g
 
 ## Harnesses
 
-| Harness           | Entry point                                       | Setup                                           |
-| ----------------- | ------------------------------------------------- | ----------------------------------------------- |
-| Vercel AI SDK     | `withMemory` from `bettermemory/ai-sdk`           | [Vercel AI SDK](#vercel-ai-sdk)                 |
-| Claude Agent SDK  | `withMemory` from `bettermemory/claude-agent-sdk` | [Claude Agent SDK](#claude-agent-sdk)           |
-| OpenAI Agents SDK | `withMemory` from `bettermemory/openai-agents`    | [OpenAI Agents SDK](#openai-agents-sdk)         |
-| Claude Code       | plugin in `packages/plugin-claude-codex`          | [Claude Code and Codex](#claude-code-and-codex) |
-| Codex             | the same plugin, from a local marketplace         | [Claude Code and Codex](#claude-code-and-codex) |
-| Pi                | `@bettermemory/plugin-pi`                         | [Pi](#pi)                                       |
+| Harness           | Entry point                                             | Setup                                           |
+| ----------------- | ------------------------------------------------------- | ----------------------------------------------- |
+| Vercel AI SDK     | `withMemory` from `@bettermemory/core/ai-sdk`           | [Vercel AI SDK](#vercel-ai-sdk)                 |
+| Claude Agent SDK  | `withMemory` from `@bettermemory/core/claude-agent-sdk` | [Claude Agent SDK](#claude-agent-sdk)           |
+| OpenAI Agents SDK | `withMemory` from `@bettermemory/core/openai-agents`    | [OpenAI Agents SDK](#openai-agents-sdk)         |
+| Claude Code       | plugin in `packages/plugin-claude-codex`                | [Claude Code and Codex](#claude-code-and-codex) |
+| Codex             | the same plugin, from a local marketplace               | [Claude Code and Codex](#claude-code-and-codex) |
+| Pi                | `@bettermemory/plugin-pi`                               | [Pi](#pi)                                       |
 
 Each SDK has a runnable example in [`examples/`](https://github.com/better-memory/bettermemory/tree/main/examples) that is also its end-to-end test. Make one `withMemory` per session.
 
@@ -91,7 +91,7 @@ Each SDK has a runnable example in [`examples/`](https://github.com/better-memor
 
 ```ts
 import { ToolLoopAgent } from "ai";
-import { withMemory } from "bettermemory/ai-sdk";
+import { withMemory } from "@bettermemory/core/ai-sdk";
 
 const agent = new ToolLoopAgent({
   model,
@@ -110,7 +110,7 @@ You get `instructions`, `tools`, `prepareStep`, `onStart` and `onEnd`. With `gen
 
 ```ts
 import { query } from "@anthropic-ai/claude-agent-sdk";
-import { withMemory } from "bettermemory/claude-agent-sdk";
+import { withMemory } from "@bettermemory/core/claude-agent-sdk";
 
 for await (const message of query({
   prompt: "I like green tea.",
@@ -130,7 +130,7 @@ Memory tools run in an in-process MCP server as `mcp__bettermemory__<name>`. Pas
 
 ```ts
 import { Agent, run } from "@openai/agents";
-import { withMemory } from "bettermemory/openai-agents";
+import { withMemory } from "@bettermemory/core/openai-agents";
 
 const { rememberRun, ...agentMemory } = await withMemory(memory, {
   sessionId: "monday",
@@ -170,18 +170,18 @@ The CLI plugins need no config: they use `openclaw()`, keep memory in `~/.better
 
 ## Presets and plugins
 
-| Preset       | Import                  | What you get                                                                                    |
-| ------------ | ----------------------- | ----------------------------------------------------------------------------------------------- |
-| `openclaw()` | `bettermemory/openclaw` | `SOUL.md`, `IDENTITY.md`, `USER.md`, `MEMORY.md`, daily notes, memory search and session search |
-| `hermes()`   | `bettermemory/hermes`   | `SOUL.md`, bounded `MEMORY.md` and `USER.md` entries, the `memory` tool and session search      |
-| Basics       | `bettermemory`          | `userProfile()`, `notes()`, `textSearch()` and `semanticSearch()`, for any agent                |
+| Preset       | Import                        | What you get                                                                                    |
+| ------------ | ----------------------------- | ----------------------------------------------------------------------------------------------- |
+| `openclaw()` | `@bettermemory/core/openclaw` | `SOUL.md`, `IDENTITY.md`, `USER.md`, `MEMORY.md`, daily notes, memory search and session search |
+| `hermes()`   | `@bettermemory/core/hermes`   | `SOUL.md`, bounded `MEMORY.md` and `USER.md` entries, the `memory` tool and session search      |
+| Basics       | `@bettermemory/core`          | `userProfile()`, `notes()`, `textSearch()` and `semanticSearch()`, for any agent                |
 
 Pass plugins in `plugins: []`. Calling a preset (`openclaw()`, `hermes()`) gives all of its plugins. Plugins that do the same job share an id, and a later one replaces an earlier one, so you never end up with two `SOUL.md` files. Drop an existing `SOUL.md` or `MEMORY.md` into `.bettermemory/users/<userId>/` (or `.bettermemory/global/` when you pass no ids) and your agent picks it up as is.
 
 ```ts
-import { betterMemory, textSearch } from "bettermemory";
-import { hermes } from "bettermemory/hermes";
-import { openclaw } from "bettermemory/openclaw";
+import { betterMemory, textSearch } from "@bettermemory/core";
+import { hermes } from "@bettermemory/core/hermes";
+import { openclaw } from "@bettermemory/core/openclaw";
 
 const memory = betterMemory({
   plugins: [
@@ -194,7 +194,7 @@ const memory = betterMemory({
 });
 ```
 
-**`openclaw.*`** from `bettermemory/openclaw`. `openclaw()` is all of these.
+**`openclaw.*`** from `@bettermemory/core/openclaw`. `openclaw()` is all of these.
 
 | Plugin           | What it does                                                                              | Tools             |
 | ---------------- | ----------------------------------------------------------------------------------------- | ----------------- |
@@ -210,7 +210,7 @@ const memory = betterMemory({
 
 Session-start context defaults to a 10,000-character budget; upstream OpenClaw allows up to 60,000, so pass `betterMemory({ budget: 60_000 })` for upstream behaviour.
 
-**`hermes.*`** from `bettermemory/hermes`. `hermes()` is all of these.
+**`hermes.*`** from `@bettermemory/core/hermes`. `hermes()` is all of these.
 
 | Plugin           | What it does                                                         | Tools            |
 | ---------------- | -------------------------------------------------------------------- | ---------------- |
@@ -221,7 +221,7 @@ Session-start context defaults to a 10,000-character budget; upstream OpenClaw a
 | `memoryGuidance` | Hermes's memory guidance                                             |                  |
 | `sessionSearch`  | search past sessions (needs `transcripts`)                           | `session_search` |
 
-**Basics** from `bettermemory`, for any agent.
+**Basics** from `@bettermemory/core`, for any agent.
 
 | Plugin             | What it does                                              | Tools                 |
 | ------------------ | --------------------------------------------------------- | --------------------- |
@@ -261,9 +261,9 @@ Session search needs past sessions. `transcripts` has two settings:
 
 ```ts
 import Database from "better-sqlite3";
-import { betterMemory } from "bettermemory";
-import { openclaw } from "bettermemory/openclaw";
-import { sqlite } from "bettermemory/sqlite";
+import { betterMemory } from "@bettermemory/core";
+import { openclaw } from "@bettermemory/core/openclaw";
+import { sqlite } from "@bettermemory/core/sqlite";
 
 const memory = betterMemory({
   storage: sqlite(new Database("memory.db")),
@@ -271,16 +271,16 @@ const memory = betterMemory({
 });
 ```
 
-| Backend         | Import                                                                | Notes                                                                       |
-| --------------- | --------------------------------------------------------------------- | --------------------------------------------------------------------------- |
-| files (default) | `fs("./.bettermemory")` from `bettermemory`                           | or pass a path string                                                       |
-| inMemory        | `inMemory()` from `bettermemory`                                      | tests and demos                                                             |
-| SQLite          | `sqlite(db)` from `bettermemory/sqlite`                               | `better-sqlite3` or `node:sqlite`; FTS5 BM25, migrates itself               |
-| Postgres        | `await postgres(client)` from `bettermemory/postgres`                 | any client with `query(sql, params)`; uses BM25 and pgvector when installed |
-| Drizzle         | `await drizzleStorage(db, { dialect })` from `bettermemory/drizzle`   | `npx bettermemory generate --orm drizzle` writes the tables                 |
-| Prisma          | `await prismaStorage(prisma, { dialect })` from `bettermemory/prisma` | `npx bettermemory generate --orm prisma` writes the models                  |
+| Backend         | Import                                                                      | Notes                                                                       |
+| --------------- | --------------------------------------------------------------------------- | --------------------------------------------------------------------------- |
+| files (default) | `fs("./.bettermemory")` from `@bettermemory/core`                           | or pass a path string                                                       |
+| inMemory        | `inMemory()` from `@bettermemory/core`                                      | tests and demos                                                             |
+| SQLite          | `sqlite(db)` from `@bettermemory/core/sqlite`                               | `better-sqlite3` or `node:sqlite`; FTS5 BM25, migrates itself               |
+| Postgres        | `await postgres(client)` from `@bettermemory/core/postgres`                 | any client with `query(sql, params)`; uses BM25 and pgvector when installed |
+| Drizzle         | `await drizzleStorage(db, { dialect })` from `@bettermemory/core/drizzle`   | `npx @bettermemory/core generate --orm drizzle` writes the tables           |
+| Prisma          | `await prismaStorage(prisma, { dialect })` from `@bettermemory/core/prisma` | `npx @bettermemory/core generate --orm prisma` writes the models            |
 
-`npx bettermemory migrate` applies the SQL for `sqlite()` and `postgres()` ahead of time, for the `storage` that `bettermemory.config.ts` default-exports (or `--config <path>`). With no `storage` on a serverless runtime, bettermemory throws, because local files do not last there.
+`npx @bettermemory/core migrate` applies the SQL for `sqlite()` and `postgres()` ahead of time, for the `storage` that `bettermemory.config.ts` default-exports (or `--config <path>`). With no `storage` on a serverless runtime, bettermemory throws, because local files do not last there.
 
 **Budget.** Session-start context fits in 10,000 characters by default (Claude Code's hook limit). Lower-priority context blocks are cut or dropped first. Change it with `betterMemory({ budget })`.
 
@@ -289,7 +289,7 @@ const memory = betterMemory({
 A plugin has tools and hooks (`sessionStart`, `turnStart`, `turnEnd`); `sessionStart` returns context blocks. Core gives it files already scoped to the session, so it never builds a `users/<id>/` path.
 
 ```ts
-import { definePlugin, ok } from "bettermemory";
+import { definePlugin, ok } from "@bettermemory/core";
 import { z } from "zod";
 
 export const todos = () =>
@@ -325,10 +325,10 @@ Tool inputs take any [Standard Schema](https://standardschema.dev) that converts
 
 ## Test your own storage or adapter
 
-`bettermemory/testing` exports the conformance suites every built-in backend and adapter passes. Run them with vitest.
+`@bettermemory/core/testing` exports the conformance suites every built-in backend and adapter passes. Run them with vitest.
 
 ```ts
-import { testStorage } from "bettermemory/testing";
+import { testStorage } from "@bettermemory/core/testing";
 
 testStorage("my storage", () => myStorage());
 ```

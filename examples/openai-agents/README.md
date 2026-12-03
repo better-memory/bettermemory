@@ -4,9 +4,9 @@ An `Agent` with OpenClaw's memory. Session 1 saves a fact to `MEMORY.md` with `u
 
 ```ts
 import { Agent, run } from "@openai/agents";
-import { betterMemory, fs } from "bettermemory";
-import { withMemory } from "bettermemory/openai-agents";
-import { openclaw } from "bettermemory/openclaw";
+import { betterMemory, fs } from "@bettermemory/core";
+import { withMemory } from "@bettermemory/core/openai-agents";
+import { openclaw } from "@bettermemory/core/openclaw";
 
 const memory = betterMemory({
   storage: fs("./.bettermemory"),

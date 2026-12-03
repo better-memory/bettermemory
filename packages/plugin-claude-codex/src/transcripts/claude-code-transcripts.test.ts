@@ -2,7 +2,7 @@ import { mkdirSync, mkdtempSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 
-import { parseSessionIds } from "bettermemory";
+import { parseSessionIds } from "@bettermemory/core";
 import { expect, it } from "vitest";
 
 import { claudeCodeTranscripts } from "./claude-code-transcripts.ts";

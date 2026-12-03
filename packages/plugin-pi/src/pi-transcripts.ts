@@ -1,6 +1,6 @@
 import { contentText } from "@bettermemory/plugin-kit/content-text";
 import { jsonlTranscripts } from "@bettermemory/plugin-kit/jsonl-transcripts";
-import { type Message, type TranscriptSource } from "bettermemory";
+import { type Message, type TranscriptSource } from "@bettermemory/core";
 import { z } from "zod";
 
 const roles: Record<"user" | "assistant" | "toolResult", Message["role"]> = {

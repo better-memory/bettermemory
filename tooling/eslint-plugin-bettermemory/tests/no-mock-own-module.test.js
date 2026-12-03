@@ -58,13 +58,13 @@ ruleTester.run("no-mock-own-module", noMockOwnModule, {
       ],
     },
     {
-      code: `vi.mock("bettermemory/testing");`,
+      code: `vi.mock("@bettermemory/core/testing");`,
       filename,
       options,
       errors: [
         {
           messageId: "mockOwnModule",
-          data: { module: "bettermemory/testing" },
+          data: { module: "@bettermemory/core/testing" },
         },
       ],
     },
