@@ -1,0 +1,24 @@
+{
+  "name": "@bettermemory/plugin-kit",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Code the bettermemory CLI plugins share: the bettermemory.config.ts loader and the JSONL transcript reader. Each plugin bundles it.",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    "./load-config": "./src/load-config.ts",
+    "./jsonl-transcripts": "./src/jsonl-transcripts.ts",
+    "./content-text": "./src/content-text.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "bettermemory": "workspace:*",
+    "jiti": "^2.7.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "vitest": "5.1.2"
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "query": "Required non-empty keywords to match in past user and assistant text.",
+  "limit": "Maximum search results: ${SESSIONS_SEARCH_MAX_LIMIT}. Defaults to ${SESSIONS_SEARCH_DEFAULT_LIMIT}."
+}

@@ -1,0 +1,1 @@
+Report recall as partial, unavailable, or stale on a top-level warning or action guidance, disabled=true, or stale=true. An optional corpus outcome of not-registered in a multi-corpus result without one is informational. If unsure after retrieval, say you checked.

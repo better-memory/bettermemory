@@ -1,0 +1,16 @@
+{
+  "name": "@bettermemory/example-claude-agent-sdk",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/agent.ts",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "0.3.332",
+    "@anthropic-ai/sdk": "1.14.0",
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "bettermemory": "workspace:*",
+    "zod": "4.6.7"
+  }
+}

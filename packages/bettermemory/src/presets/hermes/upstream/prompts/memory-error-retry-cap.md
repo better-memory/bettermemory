@@ -1,0 +1,1 @@
+Memory consolidation failed {self._consolidation_failures} times this turn. Stop retrying memory calls — leave memory unchanged for now and continue with your reply to the user. The fact can be saved in a later turn.

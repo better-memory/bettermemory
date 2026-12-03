@@ -1,0 +1,57 @@
+{
+  "name": "@bettermemory/plugin-pi",
+  "version": "0.0.0",
+  "description": "bettermemory for Pi: memory files, memory tools and session search as a Pi extension.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/better-memory/bettermemory.git",
+    "directory": "packages/plugin-pi"
+  },
+  "homepage": "https://github.com/better-memory/bettermemory/tree/main/packages/plugin-pi#readme",
+  "bugs": {
+    "url": "https://github.com/better-memory/bettermemory/issues"
+  },
+  "type": "module",
+  "keywords": [
+    "pi-package"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "files": [
+    "dist"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/extension.d.mts",
+      "default": "./dist/extension.mjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "pi": {
+    "extensions": [
+      "./dist/extension.mjs"
+    ]
+  },
+  "scripts": {
+    "build": "tsdown",
+    "typecheck": "tsc -p tsconfig.json",
+    "publint": "publint",
+    "attw": "attw --pack . --profile esm-only"
+  },
+  "dependencies": {
+    "bettermemory": "workspace:*",
+    "jiti": "^2.7.0",
+    "zod": "^4.6.7"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "typebox": "*"
+  },
+  "devDependencies": {
+    "@bettermemory/plugin-kit": "workspace:*",
+    "@earendil-works/pi-coding-agent": "1.2.0",
+    "typebox": "1.3.27"
+  }
+}

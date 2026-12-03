@@ -1,0 +1,1 @@
+Memory at {self._char_count(target):,}/{limit:,} chars; adding this entry ({len(content)} chars) would exceed the limit by {over:,} chars. Retry as ONE 'operations' batch that removes or shortens (patch) stale entries from current_entries below to free at least {over:,} chars AND adds this entry — the limit is checked only on the batch result.

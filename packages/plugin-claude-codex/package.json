@@ -1,0 +1,32 @@
+{
+  "name": "@bettermemory/plugin-claude-codex",
+  "version": "0.0.0",
+  "private": true,
+  "description": "bettermemory for Claude Code and Codex: a hook command and an MCP server.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "bettermemory": "./dist/bettermemory.mjs"
+  },
+  "files": [
+    "dist",
+    ".claude-plugin",
+    ".mcp.json",
+    "hooks"
+  ],
+  "scripts": {
+    "build": "tsdown",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "devDependencies": {
+    "@bettermemory/plugin-kit": "workspace:*",
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "bettermemory": "workspace:*",
+    "jiti": "2.7.0",
+    "vitest": "5.1.2",
+    "zod": "4.6.7"
+  }
+}

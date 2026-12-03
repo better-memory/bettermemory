@@ -1,0 +1,75 @@
+{
+  "$comment": "Numeric limits from NousResearch/hermes-agent@eab11c6728408f6cc62c1db921f1718793eb9b8f. Each value carries the upstream source line it was read from.",
+  "memory": {
+    "memoryCharLimit": {
+      "value": 2200,
+      "source": "https://github.com/NousResearch/hermes-agent/blob/eab11c6728408f6cc62c1db921f1718793eb9b8f/tools/memory_tool_store.py#L188",
+      "note": "MemoryStore default; agent_init passes mem_config.get(\"memory_char_limit\", 2200)"
+    },
+    "userCharLimit": {
+      "value": 1375,
+      "source": "https://github.com/NousResearch/hermes-agent/blob/eab11c6728408f6cc62c1db921f1718793eb9b8f/tools/memory_tool_store.py#L188",
+      "note": "MemoryStore default; agent_init passes mem_config.get(\"user_char_limit\", 1375)"
+    },
+    "entryDelimiter": {
+      "value": "\n§\n",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/eab11c6728408f6cc62c1db921f1718793eb9b8f/tools/memory_tool_store.py#L26",
+      "note": "ENTRY_DELIMITER; char count is len(ENTRY_DELIMITER.join(entries)) (L314-315)"
+    },
+    "maxConsolidationFailuresPerTurn": {
+      "value": 3,
+      "source": "https://github.com/NousResearch/hermes-agent/blob/eab11c6728408f6cc62c1db921f1718793eb9b8f/tools/memory_tool_store.py#L186",
+      "note": "_MAX_CONSOLIDATION_FAILURES_PER_TURN; the terminal retry-cap result is returned once the per-turn failure count exceeds 3, i.e. on the 4th consecutive failure (L214-221); a successful write resets the counter (L668)"
+    },
+    "blockSeparator": {
+      "value": "══════════════════════════════════════════════",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/eab11c6728408f6cc62c1db921f1718793eb9b8f/tools/memory_tool_store.py#L679",
+      "note": "\"═\" * 46"
+    }
+  },
+  "sessionSearch": {
+    "discoveryDefaultLimit": {
+      "value": 3,
+      "source": "https://github.com/NousResearch/hermes-agent/blob/eab11c6728408f6cc62c1db921f1718793eb9b8f/tools/session_search_tool.py#L960",
+      "note": "_clamp_int(limit, 3 if has_query else 10, 1, 10)"
+    },
+    "maxLimit": {
+      "value": 10,
+      "source": "https://github.com/NousResearch/hermes-agent/blob/eab11c6728408f6cc62c1db921f1718793eb9b8f/tools/session_search_tool.py#L960"
+    },
+    "scrollWindowDefault": {
+      "value": 5,
+      "source": "https://github.com/NousResearch/hermes-agent/blob/eab11c6728408f6cc62c1db921f1718793eb9b8f/tools/session_search_tool.py#L897",
+      "note": "_clamp_int(window, 5, 1, 20)"
+    },
+    "scrollWindowMin": {
+      "value": 1,
+      "source": "https://github.com/NousResearch/hermes-agent/blob/eab11c6728408f6cc62c1db921f1718793eb9b8f/tools/session_search_tool.py#L897"
+    },
+    "scrollWindowMax": {
+      "value": 20,
+      "source": "https://github.com/NousResearch/hermes-agent/blob/eab11c6728408f6cc62c1db921f1718793eb9b8f/tools/session_search_tool.py#L897"
+    },
+    "excludeSessionIdsCap": {
+      "value": 20,
+      "source": "https://github.com/NousResearch/hermes-agent/blob/eab11c6728408f6cc62c1db921f1718793eb9b8f/tools/session_search_tool.py#L66"
+    },
+    "discoverScanLimit": {
+      "value": 300,
+      "source": "https://github.com/NousResearch/hermes-agent/blob/eab11c6728408f6cc62c1db921f1718793eb9b8f/tools/session_search_tool.py#L64"
+    },
+    "readMaxContent": {
+      "value": 2000,
+      "source": "https://github.com/NousResearch/hermes-agent/blob/eab11c6728408f6cc62c1db921f1718793eb9b8f/tools/session_search_tool.py#L51"
+    },
+    "readHead": {
+      "value": 20,
+      "source": "https://github.com/NousResearch/hermes-agent/blob/eab11c6728408f6cc62c1db921f1718793eb9b8f/tools/session_search_tool.py#L776",
+      "note": "_read_session(head=20, tail=10): a session longer than head + tail returns its first 20 and last 10 messages"
+    },
+    "readTail": {
+      "value": 10,
+      "source": "https://github.com/NousResearch/hermes-agent/blob/eab11c6728408f6cc62c1db921f1718793eb9b8f/tools/session_search_tool.py#L776"
+    }
+  }
+}

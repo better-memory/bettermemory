@@ -1,0 +1,12 @@
+{
+  "extends": "../tsconfig.base.json",
+  "compilerOptions": {
+    "types": ["node"],
+    "isolatedDeclarations": false
+  },
+  "include": [
+    "_utils",
+    "*.ts",
+    "../packages/bettermemory/src/text-imports.d.ts"
+  ]
+}

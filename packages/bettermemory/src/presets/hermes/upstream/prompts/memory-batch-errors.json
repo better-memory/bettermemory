@@ -1,0 +1,14 @@
+{
+  "addContentRequired": "{pos}: content is required.",
+  "oldTextRequired": "{pos}: old_text is required.",
+  "patchContentRequired": "{pos}: content is required — set this operation object's own 'content' to the new text for the old_text span. {PATCH_DROP_HINT}",
+  "patchDropHint": "To drop text inside an entry, patch a longer span that contains it; 'remove' deletes the whole entry.",
+  "ambiguous": "{pos}: '{old_text}' matched multiple distinct entries -- be more specific.",
+  "noMatch": "No entry matched '{old_text}'.{hint} Retry the {verb} with old_text copied verbatim from the intended entry",
+  "noMatchSpansEntries": " old_text must come from ONE entry ('§' separates entries); use one op per entry.",
+  "noMatchClosest": " (closest_entries below).",
+  "noMatchEnd": ".",
+  "repeatedSpan": "'{old_text}' appears {count} times in the matched entry, and patch edits one span. Include more surrounding text so old_text occurs once.",
+  "patchNoOp": "Patch is a no-op: '{old_text}' -> '{new_text}' leaves the entry unchanged.",
+  "overLimit": "would put memory at {new_total:,}/{limit:,} chars: free at least {new_total - limit:,} chars"
+}

@@ -1,0 +1,47 @@
+{
+  "$schema": "https://unpkg.com/knip@6/schema.json",
+  "workspaces": {
+    ".": {
+      "entry": ["e2e/**/*.test.ts"],
+      "project": ["e2e/**/*.ts"]
+    },
+    "packages/bettermemory": {
+      "entry": ["src/**/*.test.ts"],
+      "project": ["src/**/*.ts"]
+    },
+    "packages/plugin-pi": {
+      "entry": ["src/**/*.test.ts"],
+      "project": ["src/**/*.ts"],
+      "ignoreDependencies": ["jiti"]
+    },
+    "tooling/eslint-plugin-bettermemory": {
+      "entry": ["tests/**/*.test.js"],
+      "project": ["**/*.js"]
+    },
+    "examples/ai-sdk": {
+      "entry": ["*.e2e.test.ts"],
+      "project": ["**/*.ts"]
+    },
+    "examples/claude-agent-sdk": {
+      "entry": ["*.e2e.test.ts"],
+      "project": ["**/*.ts"]
+    },
+    "live": {
+      "entry": ["*.live.test.ts"],
+      "project": ["**/*.ts"]
+    },
+    "examples/openai-agents": {
+      "entry": ["*.e2e.test.ts"],
+      "project": ["**/*.ts"]
+    },
+    "packages/plugin-claude-codex": {
+      "entry": ["src/**/*.test.ts"],
+      "project": ["src/**/*.ts"],
+      "ignoreDependencies": ["jiti"]
+    },
+    "packages/plugin-kit": {
+      "entry": ["src/**/*.test.ts"],
+      "project": ["src/**/*.ts"]
+    }
+  }
+}

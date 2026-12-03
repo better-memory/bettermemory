@@ -1,0 +1,14 @@
+{
+  "name": "@bettermemory/example-ai-sdk",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/agent.ts",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@ai-sdk/openai": "4.0.125",
+    "ai": "7.0.184",
+    "bettermemory": "workspace:*"
+  }
+}

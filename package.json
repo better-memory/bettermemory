@@ -1,0 +1,47 @@
+{
+  "name": "bettermemory-monorepo",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "packageManager": "pnpm@12.23.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "turbo run build",
+    "check": "pnpm build && pnpm lint && pnpm typecheck",
+    "lint": "pnpm lint:oxlint && pnpm lint:eslint",
+    "lint:oxlint": "oxlint --report-unused-disable-directives",
+    "lint:eslint": "NODE_OPTIONS=--max-old-space-size=4096 eslint .",
+    "lint:fix": "oxlint --report-unused-disable-directives --fix && NODE_OPTIONS=--max-old-space-size=4096 eslint . --fix",
+    "typecheck": "tsc -p tsconfig.json && turbo run typecheck",
+    "test": "vitest run",
+    "test:diff": "vitest run --changed origin/main --passWithNoTests",
+    "test:watch": "vitest",
+    "format": "prettier --write . --cache",
+    "format:check": "prettier --check . --cache",
+    "publint": "turbo run publint",
+    "attw": "turbo run attw",
+    "knip": "knip",
+    "changeset": "changeset"
+  },
+  "devDependencies": {
+    "@arethetypeswrong/cli": "0.18.5",
+    "@changesets/cli": "3.1.0",
+    "@types/node": "22.20.7",
+    "@typescript-eslint/parser": "8.74.0",
+    "@typescript-eslint/rule-tester": "8.74.0",
+    "@typescript-eslint/utils": "8.74.0",
+    "eslint": "10.16.0",
+    "knip": "6.49.0",
+    "oxlint": "1.95.0",
+    "oxlint-tsgolint": "7.0.2009",
+    "prettier": "3.10.1",
+    "publint": "0.3.25",
+    "tsdown": "0.23.7",
+    "turbo": "2.11.13",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.74.0",
+    "vitest": "5.1.2"
+  }
+}

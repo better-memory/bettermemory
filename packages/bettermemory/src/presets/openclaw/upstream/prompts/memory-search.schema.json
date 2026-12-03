@@ -1,0 +1,28 @@
+{
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string"
+    },
+    "maxResults": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "minScore": {
+      "type": "number"
+    },
+    "corpus": {
+      "type": "string",
+      "enum": [
+        "memory",
+        "wiki",
+        "all",
+        "sessions"
+      ]
+    }
+  },
+  "required": [
+    "query"
+  ],
+  "additionalProperties": false
+}

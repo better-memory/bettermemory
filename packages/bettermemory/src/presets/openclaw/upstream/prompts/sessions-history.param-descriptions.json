@@ -1,0 +1,5 @@
+{
+  "offset": "Plain-pagination offset. Ignored when messageId is set; limit still bounds anchored history.",
+  "messageId": "Return history around this message id. Ignores offset; limit bounds the window.",
+  "sessionId": "Transcript session id that owns messageId. Requires messageId; omit for the latest tail."
+}

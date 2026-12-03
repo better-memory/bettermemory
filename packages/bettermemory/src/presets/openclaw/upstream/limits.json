@@ -1,0 +1,170 @@
+{
+  "$comment": "Numeric limits from openclaw/openclaw@d3af9806fa78bc8e3f559126a818db766f936943. Each value carries the upstream source line it was read from.",
+  "bootstrap": {
+    "perFileMaxChars": {
+      "value": 20000,
+      "source": "https://github.com/openclaw/openclaw/blob/d3af9806fa78bc8e3f559126a818db766f936943/src/agents/embedded-agent-helpers/bootstrap-limits.ts#L3",
+      "note": "DEFAULT_BOOTSTRAP_MAX_CHARS; config agents.defaults.bootstrapMaxChars overrides"
+    },
+    "totalMaxChars": {
+      "value": 60000,
+      "source": "https://github.com/openclaw/openclaw/blob/d3af9806fa78bc8e3f559126a818db766f936943/src/agents/embedded-agent-helpers/bootstrap.ts#L14",
+      "note": "DEFAULT_BOOTSTRAP_TOTAL_MAX_CHARS; consumed in Project Context file order; config agents.defaults.bootstrapTotalMaxChars overrides"
+    },
+    "userMdMaxChars": {
+      "value": 4000,
+      "source": "https://github.com/openclaw/openclaw/blob/d3af9806fa78bc8e3f559126a818db766f936943/src/agents/embedded-agent-helpers/bootstrap.ts#L17",
+      "note": "USER_BOOTSTRAP_MAX_CHARS; effective USER.md budget is min(perFileMaxChars, 4000) (L348-351)"
+    },
+    "minFileBudgetChars": {
+      "value": 64,
+      "source": "https://github.com/openclaw/openclaw/blob/d3af9806fa78bc8e3f559126a818db766f936943/src/agents/embedded-agent-helpers/bootstrap.ts#L18",
+      "note": "remaining total budget below this skips the rest of the files (L342-347)"
+    },
+    "headRatio": {
+      "value": 0.75,
+      "source": "https://github.com/openclaw/openclaw/blob/d3af9806fa78bc8e3f559126a818db766f936943/src/agents/embedded-agent-helpers/bootstrap.ts#L23",
+      "note": "generic truncation; ratios split maxChars minus marker and separators"
+    },
+    "tailRatio": {
+      "value": 0.25,
+      "source": "https://github.com/openclaw/openclaw/blob/d3af9806fa78bc8e3f559126a818db766f936943/src/agents/embedded-agent-helpers/bootstrap.ts#L24"
+    },
+    "minTrimmedContentChars": {
+      "value": 16,
+      "source": "https://github.com/openclaw/openclaw/blob/d3af9806fa78bc8e3f559126a818db766f936943/src/agents/embedded-agent-helpers/bootstrap.ts#L25",
+      "note": "below this usable budget the compact marker is used (L229-234)"
+    },
+    "agentsHeadRatio": {
+      "value": 0.45,
+      "source": "https://github.com/openclaw/openclaw/blob/d3af9806fa78bc8e3f559126a818db766f936943/src/agents/embedded-agent-helpers/bootstrap.ts#L29",
+      "note": "AGENTS.md special-case truncation"
+    },
+    "agentsTailRatio": {
+      "value": 0.15,
+      "source": "https://github.com/openclaw/openclaw/blob/d3af9806fa78bc8e3f559126a818db766f936943/src/agents/embedded-agent-helpers/bootstrap.ts#L30"
+    },
+    "agentsPolicyDigestRatio": {
+      "value": 0.35,
+      "source": "https://github.com/openclaw/openclaw/blob/d3af9806fa78bc8e3f559126a818db766f936943/src/agents/embedded-agent-helpers/bootstrap.ts#L28"
+    },
+    "agentsPolicyDigestMaxLineChars": {
+      "value": 240,
+      "source": "https://github.com/openclaw/openclaw/blob/d3af9806fa78bc8e3f559126a818db766f936943/src/agents/embedded-agent-helpers/bootstrap.ts#L31"
+    }
+  },
+  "dailyNotesPrelude": {
+    "dailyMemoryDays": {
+      "value": 2,
+      "source": "https://github.com/openclaw/openclaw/blob/d3af9806fa78bc8e3f559126a818db766f936943/src/auto-reply/reply/startup-context.ts#L176",
+      "note": "resolveIntegerOption(..., 2, { min: 1, max: 14 }); today + yesterday (local), plus UTC today when it differs (L33-53)"
+    },
+    "maxFileBytes": {
+      "value": 16384,
+      "source": "https://github.com/openclaw/openclaw/blob/d3af9806fa78bc8e3f559126a818db766f936943/src/auto-reply/reply/startup-context.ts#L177-L180",
+      "note": "min 1, max 65536"
+    },
+    "maxFileChars": {
+      "value": 1200,
+      "source": "https://github.com/openclaw/openclaw/blob/d3af9806fa78bc8e3f559126a818db766f936943/src/auto-reply/reply/startup-context.ts#L181-L184",
+      "note": "min 1, max 10000"
+    },
+    "maxTotalChars": {
+      "value": 2800,
+      "source": "https://github.com/openclaw/openclaw/blob/d3af9806fa78bc8e3f559126a818db766f936943/src/auto-reply/reply/startup-context.ts#L185-L188",
+      "note": "min 1, max 50000"
+    },
+    "maxSluggedFilesPerDay": {
+      "value": 4,
+      "source": "https://github.com/openclaw/openclaw/blob/d3af9806fa78bc8e3f559126a818db766f936943/src/auto-reply/reply/startup-context.ts#L10",
+      "note": "memory/<YYYY-MM-DD>-*.md, newest mtime first, in addition to memory/<YYYY-MM-DD>.md"
+    }
+  },
+  "memoryGet": {
+    "defaultLines": {
+      "value": 120,
+      "source": "https://github.com/openclaw/openclaw/blob/d3af9806fa78bc8e3f559126a818db766f936943/packages/memory-host-sdk/src/host/read-file-shared.ts#L8",
+      "note": "DEFAULT_MEMORY_READ_LINES; lines returned when `lines` is omitted"
+    },
+    "maxChars": {
+      "value": 12000,
+      "source": "https://github.com/openclaw/openclaw/blob/d3af9806fa78bc8e3f559126a818db766f936943/packages/memory-host-sdk/src/host/read-file-shared.ts#L10",
+      "note": "DEFAULT_MEMORY_READ_MAX_CHARS; excerpt cut at whole lines to fit"
+    }
+  },
+  "memorySearch": {
+    "chunkTokens": {
+      "value": 400,
+      "source": "https://github.com/openclaw/openclaw/blob/d3af9806fa78bc8e3f559126a818db766f936943/src/agents/memory-search.ts#L290"
+    },
+    "chunkOverlapTokens": {
+      "value": 80,
+      "source": "https://github.com/openclaw/openclaw/blob/d3af9806fa78bc8e3f559126a818db766f936943/src/agents/memory-search.ts#L290"
+    },
+    "maxResults": {
+      "value": 6,
+      "source": "https://github.com/openclaw/openclaw/blob/d3af9806fa78bc8e3f559126a818db766f936943/src/agents/memory-search.ts#L85",
+      "note": "DEFAULT_MAX_RESULTS; config query.maxResults overrides (L156-157)"
+    },
+    "minScore": {
+      "value": 0.35,
+      "source": "https://github.com/openclaw/openclaw/blob/d3af9806fa78bc8e3f559126a818db766f936943/src/agents/memory-search.ts#L86",
+      "note": "DEFAULT_MIN_SCORE; clamped to [0,1] (L158-162)"
+    },
+    "hybrid": {
+      "vectorWeight": {
+        "value": 0.7,
+        "source": "https://github.com/openclaw/openclaw/blob/d3af9806fa78bc8e3f559126a818db766f936943/src/agents/memory-search.ts#L165"
+      },
+      "textWeight": {
+        "value": 0.3,
+        "source": "https://github.com/openclaw/openclaw/blob/d3af9806fa78bc8e3f559126a818db766f936943/src/agents/memory-search.ts#L166"
+      },
+      "candidateMultiplier": {
+        "value": 4,
+        "source": "https://github.com/openclaw/openclaw/blob/d3af9806fa78bc8e3f559126a818db766f936943/src/agents/memory-search.ts#L167"
+      },
+      "mmrLambda": {
+        "value": 0.7,
+        "source": "https://github.com/openclaw/openclaw/blob/d3af9806fa78bc8e3f559126a818db766f936943/src/agents/memory-search.ts#L168",
+        "note": "mmr enabled: true"
+      },
+      "temporalDecayHalfLifeDays": {
+        "value": 30,
+        "source": "https://github.com/openclaw/openclaw/blob/d3af9806fa78bc8e3f559126a818db766f936943/src/agents/memory-search.ts#L169",
+        "note": "temporalDecay enabled: true"
+      }
+    },
+    "snippetMaxChars": {
+      "value": 700,
+      "source": "https://github.com/openclaw/openclaw/blob/d3af9806fa78bc8e3f559126a818db766f936943/extensions/memory-core/src/memory/manager-search-retrieval.ts#L37",
+      "note": "SNIPPET_MAX_CHARS"
+    },
+    "ftsTokenizer": {
+      "value": "unicode61",
+      "source": "https://github.com/openclaw/openclaw/blob/d3af9806fa78bc8e3f559126a818db766f936943/src/agents/memory-search.ts#L280-L283"
+    }
+  },
+  "sessionsSearch": {
+    "defaultLimit": {
+      "value": 10,
+      "source": "https://github.com/openclaw/openclaw/blob/d3af9806fa78bc8e3f559126a818db766f936943/src/agents/tools/sessions-search-tool.ts#L44"
+    },
+    "maxLimit": {
+      "value": 25,
+      "source": "https://github.com/openclaw/openclaw/blob/d3af9806fa78bc8e3f559126a818db766f936943/src/agents/tools/sessions-search-tool.ts#L45"
+    },
+    "maxQueryChars": {
+      "value": 4096,
+      "source": "https://github.com/openclaw/openclaw/blob/d3af9806fa78bc8e3f559126a818db766f936943/src/agents/tools/sessions-search-tool.ts#L47"
+    },
+    "maxBytes": {
+      "value": 32768,
+      "source": "https://github.com/openclaw/openclaw/blob/d3af9806fa78bc8e3f559126a818db766f936943/src/agents/tools/sessions-search-tool.ts#L48"
+    },
+    "snippetMaxChars": {
+      "value": 300,
+      "source": "https://github.com/openclaw/openclaw/blob/d3af9806fa78bc8e3f559126a818db766f936943/src/agents/tools/sessions-search-tool.ts#L49"
+    }
+  }
+}

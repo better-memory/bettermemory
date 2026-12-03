@@ -1,0 +1,14 @@
+{
+  "name": "@bettermemory/example-openai-agents",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/agent.ts",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@openai/agents": "0.22.0",
+    "bettermemory": "workspace:*",
+    "zod": "4.6.7"
+  }
+}

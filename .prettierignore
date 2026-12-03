@@ -1,0 +1,7 @@
+pnpm-lock.yaml
+dist
+coverage
+.turbo
+.changeset/*.md
+packages/bettermemory/src/presets/*/upstream/**
+!packages/bettermemory/src/presets/*/upstream/UPSTREAM.md

@@ -1,0 +1,28 @@
+{
+  "type": "object",
+  "properties": {
+    "path": {
+      "type": "string"
+    },
+    "from": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "lines": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "corpus": {
+      "type": "string",
+      "enum": [
+        "memory",
+        "wiki",
+        "all"
+      ]
+    }
+  },
+  "required": [
+    "path"
+  ],
+  "additionalProperties": false
+}

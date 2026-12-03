@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "bettermemory": {
+      "command": "node",
+      "args": [
+        "--input-type=module",
+        "-e",
+        "await import(new URL('dist/bettermemory.mjs', (await import('node:url')).pathToFileURL((process.env.CLAUDE_PLUGIN_ROOT ?? process.cwd()) + '/')))",
+        "mcp"
+      ],
+      "cwd": "."
+    }
+  }
+}
