@@ -1,6 +1,6 @@
 {
   "name": "@bettermemory/plugin-pi",
-  "version": "0.0.0",
+  "version": "0.0.1",
   "description": "bettermemory for Pi: memory files, memory tools and session search as a Pi extension.",
   "license": "MIT",
   "repository": {
