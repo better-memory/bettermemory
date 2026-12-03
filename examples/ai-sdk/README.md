@@ -5,9 +5,9 @@ A `ToolLoopAgent` with OpenClaw's memory. Session 1 saves a fact to `MEMORY.md` 
 ```ts
 import { createOpenAI } from "@ai-sdk/openai";
 import { ToolLoopAgent } from "ai";
-import { betterMemory, fs } from "bettermemory";
-import { withMemory } from "bettermemory/ai-sdk";
-import { openclaw } from "bettermemory/openclaw";
+import { betterMemory, fs } from "@bettermemory/core";
+import { withMemory } from "@bettermemory/core/ai-sdk";
+import { openclaw } from "@bettermemory/core/openclaw";
 
 const memory = betterMemory({
   storage: fs("./.bettermemory"),

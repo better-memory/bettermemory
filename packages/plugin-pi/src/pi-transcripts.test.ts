@@ -2,8 +2,8 @@ import { mkdtempSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 
-import { betterMemory, inMemory, parseSessionIds } from "bettermemory";
-import { hermes } from "bettermemory/hermes";
+import { betterMemory, inMemory, parseSessionIds } from "@bettermemory/core";
+import { hermes } from "@bettermemory/core/hermes";
 import { expect, it } from "vitest";
 
 import { piTranscripts } from "./pi-transcripts.ts";

@@ -11,7 +11,7 @@ export const parseRows = <Schema extends z.ZodType>(
   if (!parsed.success)
     return err(
       new StorageError(
-        `The database returned rows bettermemory did not expect: ${parsed.error.message}. Run \`npx bettermemory migrate\` and check nothing else writes to the bettermemory_ tables.`,
+        `The database returned rows bettermemory did not expect: ${parsed.error.message}. Run \`npx @bettermemory/core migrate\` and check nothing else writes to the bettermemory_ tables.`,
         { cause: parsed.error },
       ),
     );

@@ -2,9 +2,9 @@ import { argv, stdout } from "node:process";
 import { fileURLToPath } from "node:url";
 
 import { Agent, run } from "@openai/agents";
-import { type BetterMemory, betterMemory, fs } from "bettermemory";
-import { withMemory } from "bettermemory/openai-agents";
-import { openclaw } from "bettermemory/openclaw";
+import { type BetterMemory, betterMemory, fs } from "@bettermemory/core";
+import { withMemory } from "@bettermemory/core/openai-agents";
+import { openclaw } from "@bettermemory/core/openclaw";
 
 export const ask = async (
   memory: BetterMemory,

@@ -1,4 +1,8 @@
-import { type BetterMemoryConfigError, ok, type Result } from "bettermemory";
+import {
+  type BetterMemoryConfigError,
+  ok,
+  type Result,
+} from "@bettermemory/core";
 
 import packageJson from "../../package.json" with { type: "json" };
 import { type Dialect, type PluginEnv } from "../memory/dialects.ts";

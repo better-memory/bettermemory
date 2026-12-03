@@ -11,7 +11,7 @@ import {
   type Result,
   type StorageConfig,
   type TranscriptsConfig,
-} from "bettermemory";
+} from "@bettermemory/core";
 import { z } from "zod";
 
 const isObject = (value: unknown) =>

@@ -11,7 +11,7 @@ import {
   parseSessionIds,
   StorageError,
   type TranscriptSource,
-} from "bettermemory";
+} from "@bettermemory/core";
 
 export interface JsonlLayout {
   root: string;

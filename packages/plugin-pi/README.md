@@ -33,7 +33,7 @@ Put a `bettermemory.config.ts` in the project folder. It takes the same options 
 
 ```ts
 import type { PiMemoryConfig } from "@bettermemory/plugin-pi";
-import { userProfile, notes } from "bettermemory";
+import { userProfile, notes } from "@bettermemory/core";
 
 export default {
   plugins: [userProfile(), notes()],

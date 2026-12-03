@@ -14,7 +14,7 @@
     "typecheck": "tsc -p tsconfig.json"
   },
   "dependencies": {
-    "bettermemory": "workspace:*",
+    "@bettermemory/core": "workspace:*",
     "jiti": "^2.7.0",
     "zod": "^4.6.7"
   },

@@ -1,5 +1,5 @@
 import { Agent, run, setTracingDisabled } from "@openai/agents";
-import { withMemory } from "bettermemory/openai-agents";
+import { withMemory } from "@bettermemory/core/openai-agents";
 import { describe, expect, it } from "vitest";
 
 import { seededMemory } from "./_utils/seeded-memory.ts";

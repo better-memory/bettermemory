@@ -5,8 +5,12 @@ import { join } from "node:path";
 import { contentText } from "@bettermemory/plugin-kit/content-text";
 import { loadConfig } from "@bettermemory/plugin-kit/load-config";
 import type { ExtensionAPI } from "@earendil-works/pi-coding-agent";
-import { betterMemory, fromPromise, type MemorySession } from "bettermemory";
-import { openclaw } from "bettermemory/openclaw";
+import {
+  betterMemory,
+  fromPromise,
+  type MemorySession,
+} from "@bettermemory/core";
+import { openclaw } from "@bettermemory/core/openclaw";
 import { Type } from "typebox";
 
 import { piTranscripts } from "./pi-transcripts.ts";

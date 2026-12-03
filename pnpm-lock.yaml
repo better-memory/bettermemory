@@ -245,12 +245,12 @@ importers:
       '@ai-sdk/openai':
         specifier: 4.0.125
         version: 4.0.125(zod@4.6.7)
+      '@bettermemory/core':
+        specifier: workspace:*
+        version: link:../../packages/bettermemory
       ai:
         specifier: 7.0.184
         version: 7.0.184(zod@4.6.7)
-      bettermemory:
-        specifier: workspace:*
-        version: link:../../packages/bettermemory
 
   examples/claude-agent-sdk:
     dependencies:
@@ -260,24 +260,24 @@ importers:
       '@anthropic-ai/sdk':
         specifier: 1.14.0
         version: 1.14.0(zod@4.6.7)
+      '@bettermemory/core':
+        specifier: workspace:*
+        version: link:../../packages/bettermemory
       '@modelcontextprotocol/sdk':
         specifier: 1.32.2
         version: 1.32.2(supports-color@7.2.0)(zod@4.6.7)
-      bettermemory:
-        specifier: workspace:*
-        version: link:../../packages/bettermemory
       zod:
         specifier: 4.6.7
         version: 4.6.7
 
   examples/openai-agents:
     dependencies:
+      '@bettermemory/core':
+        specifier: workspace:*
+        version: link:../../packages/bettermemory
       '@openai/agents':
         specifier: 0.22.0
         version: 0.22.0(@aws-sdk/credential-provider-node@3.972.82)(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@7.2.0))(supports-color@7.2.0)(undici@8.10.2)(ws@8.23.1)(zod@4.6.7)
-      bettermemory:
-        specifier: workspace:*
-        version: link:../../packages/bettermemory
       zod:
         specifier: 4.6.7
         version: 4.6.7
@@ -293,6 +293,9 @@ importers:
       '@anthropic-ai/sdk':
         specifier: 1.14.0
         version: 1.14.0(zod@4.6.7)
+      '@bettermemory/core':
+        specifier: workspace:*
+        version: link:../packages/bettermemory
       '@modelcontextprotocol/sdk':
         specifier: 1.32.2
         version: 1.32.2(supports-color@7.2.0)(zod@4.6.7)
@@ -302,9 +305,6 @@ importers:
       ai:
         specifier: 7.0.184
         version: 7.0.184(zod@4.6.7)
-      bettermemory:
-        specifier: workspace:*
-        version: link:../packages/bettermemory
       zod:
         specifier: 4.6.7
         version: 4.6.7
@@ -390,15 +390,15 @@ importers:
 
   packages/plugin-claude-codex:
     devDependencies:
+      '@bettermemory/core':
+        specifier: workspace:*
+        version: link:../bettermemory
       '@bettermemory/plugin-kit':
         specifier: workspace:*
         version: link:../plugin-kit
       '@modelcontextprotocol/sdk':
         specifier: 1.32.2
         version: 1.32.2(supports-color@7.2.0)(zod@4.6.7)
-      bettermemory:
-        specifier: workspace:*
-        version: link:../bettermemory
       jiti:
         specifier: 2.7.0
         version: 2.7.0
@@ -411,7 +411,7 @@ importers:
 
   packages/plugin-kit:
     dependencies:
-      bettermemory:
+      '@bettermemory/core':
         specifier: workspace:*
         version: link:../bettermemory
       jiti:
@@ -427,7 +427,7 @@ importers:
 
   packages/plugin-pi:
     dependencies:
-      bettermemory:
+      '@bettermemory/core':
         specifier: workspace:*
         version: link:../bettermemory
       jiti:

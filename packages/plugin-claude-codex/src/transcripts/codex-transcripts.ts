@@ -2,7 +2,7 @@ import { createHash } from "node:crypto";
 import { join } from "node:path";
 
 import { jsonlTranscripts } from "@bettermemory/plugin-kit/jsonl-transcripts";
-import { type TranscriptSource } from "bettermemory";
+import { type TranscriptSource } from "@bettermemory/core";
 import { z } from "zod";
 
 const lineSchema = z.object({

@@ -34,7 +34,7 @@ Run `pnpm check` and `pnpm test:diff` before you push (in a fork, sync your `mai
 
 ## Adding things
 
-Storage backends and adapters prove themselves with the conformance suites `testStorage` and `testAdapter`, exported from `bettermemory/testing`. Call the suite from your backend's or adapter's test file; don't write your own copy of its checks.
+Storage backends and adapters prove themselves with the conformance suites `testStorage` and `testAdapter`, exported from `@bettermemory/core/testing`. Call the suite from your backend's or adapter's test file; don't write your own copy of its checks.
 
 ## Pull requests
 

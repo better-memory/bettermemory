@@ -2,7 +2,12 @@ import { createHash, randomUUID } from "node:crypto";
 import { mkdir, readFile, rename, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 
-import { fromPromise, fromThrowable, ok, StorageError } from "bettermemory";
+import {
+  fromPromise,
+  fromThrowable,
+  ok,
+  StorageError,
+} from "@bettermemory/core";
 import { z } from "zod";
 
 import { type Dialect } from "./dialects.ts";

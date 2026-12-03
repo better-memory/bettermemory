@@ -2,7 +2,7 @@ import { join } from "node:path";
 
 import { contentText } from "@bettermemory/plugin-kit/content-text";
 import { jsonlTranscripts } from "@bettermemory/plugin-kit/jsonl-transcripts";
-import { type TranscriptSource } from "bettermemory";
+import { type TranscriptSource } from "@bettermemory/core";
 import { z } from "zod";
 
 const lineSchema = z.object({

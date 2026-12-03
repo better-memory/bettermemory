@@ -10,8 +10,8 @@ import {
   type MemorySession,
   ok,
   type Result,
-} from "bettermemory";
-import { openclaw } from "bettermemory/openclaw";
+} from "@bettermemory/core";
+import { openclaw } from "@bettermemory/core/openclaw";
 
 import { type Dialect, dialects, type PluginEnv } from "./dialects.ts";
 import { stderrLogger } from "./stderr-logger.ts";

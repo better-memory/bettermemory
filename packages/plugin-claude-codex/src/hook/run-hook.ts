@@ -5,7 +5,7 @@ import {
   InvalidInputError,
   ok,
   type Result,
-} from "bettermemory";
+} from "@bettermemory/core";
 import { z } from "zod";
 
 import { type Dialect, type PluginEnv } from "../memory/dialects.ts";

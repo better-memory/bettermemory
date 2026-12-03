@@ -41,7 +41,7 @@
     "attw": "attw --pack . --profile esm-only"
   },
   "dependencies": {
-    "bettermemory": "workspace:*",
+    "@bettermemory/core": "workspace:*",
     "jiti": "^2.7.0",
     "zod": "^4.6.7"
   },

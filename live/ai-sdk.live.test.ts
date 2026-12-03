@@ -1,6 +1,6 @@
 import { createOpenAI } from "@ai-sdk/openai";
 import { ToolLoopAgent } from "ai";
-import { withMemory } from "bettermemory/ai-sdk";
+import { withMemory } from "@bettermemory/core/ai-sdk";
 import { describe, expect, it } from "vitest";
 
 import { seededMemory } from "./_utils/seeded-memory.ts";

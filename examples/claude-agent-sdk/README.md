@@ -4,9 +4,9 @@ A Claude Agent SDK `query` with OpenClaw's memory. Session 1 saves a fact to `ME
 
 ```ts
 import { query } from "@anthropic-ai/claude-agent-sdk";
-import { betterMemory, fs } from "bettermemory";
-import { withMemory } from "bettermemory/claude-agent-sdk";
-import { openclaw } from "bettermemory/openclaw";
+import { betterMemory, fs } from "@bettermemory/core";
+import { withMemory } from "@bettermemory/core/claude-agent-sdk";
+import { openclaw } from "@bettermemory/core/openclaw";
 
 const memory = betterMemory({
   storage: fs("./.bettermemory"),

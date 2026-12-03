@@ -8,7 +8,7 @@ import {
 import { mockedSpecifier } from "./_utils/mocked-specifier.js";
 
 // Relative paths and `~/` resolve inside `root`; the published package name is ours too.
-const OWN = /^(\.|~\/|bettermemory(\/|$))/;
+const OWN = /^(\.|~\/|@bettermemory\/core(\/|$))/;
 
 const asAlias = (context, specifier, root) =>
   specifier.startsWith(".")

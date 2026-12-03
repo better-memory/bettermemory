@@ -3,9 +3,9 @@ import { fileURLToPath } from "node:url";
 
 import { createOpenAI } from "@ai-sdk/openai";
 import { ToolLoopAgent } from "ai";
-import { type BetterMemory, betterMemory, fs } from "bettermemory";
-import { withMemory } from "bettermemory/ai-sdk";
-import { openclaw } from "bettermemory/openclaw";
+import { type BetterMemory, betterMemory, fs } from "@bettermemory/core";
+import { withMemory } from "@bettermemory/core/ai-sdk";
+import { openclaw } from "@bettermemory/core/openclaw";
 
 export const ask = async (
   memory: BetterMemory,

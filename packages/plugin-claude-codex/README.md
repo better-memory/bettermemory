@@ -90,7 +90,7 @@ With no config it uses the OpenClaw preset, keeps memory in `~/.bettermemory/` (
 To change that, default-export a config from `bettermemory.config.ts` in the project, or from `~/.bettermemory/config.ts` for every project. The project file wins.
 
 ```ts
-import { notes, userProfile } from "bettermemory";
+import { notes, userProfile } from "@bettermemory/core";
 
 export default {
   userId: "ada",
