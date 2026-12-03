@@ -1,5 +1,0 @@
----
-"@bettermemory/core": minor
----
-
-Add `sqlite(db)` (`@bettermemory/core/sqlite`) and `postgres(client)` (`@bettermemory/core/postgres`) storage. Each keeps files, transcripts (one row per message) and a contentless search index in the database. `sqlite()` takes a `better-sqlite3`, `node:sqlite` or `bun:sqlite` database, ranks with FTS5's BM25, searches fuzzily with trigrams and uses sqlite-vec for vectors when it is loaded. `postgres()` takes any client with `query(sql, params)` returning `{ rows }` (pg, Neon, Vercel Postgres, PGlite), ranks with BM25 when `pg_search` (ParadeDB) is installed and `ts_rank_cd` otherwise, and uses `pg_trgm` and pgvector when installed. The BM25 indexes sit on the messages and files tables themselves, so text a harness transcript source owns stays on `ts_rank_cd` rather than being copied (logged once per collection); `pg_textsearch` is not supported yet. Add the `bettermemory migrate` command, which applies the bundled SQL migrations to the storage in `bettermemory.config.ts` (`--dry-run` prints the SQL).
