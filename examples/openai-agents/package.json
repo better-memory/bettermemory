@@ -7,7 +7,7 @@
     "typecheck": "tsc -p tsconfig.json"
   },
   "dependencies": {
-    "@openai/agents": "0.22.0",
+    "@openai/agents": "0.23.1",
     "@bettermemory/core": "workspace:*",
     "zod": "4.6.7"
   }
