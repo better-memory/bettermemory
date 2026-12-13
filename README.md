@@ -71,9 +71,6 @@ Try it: `node agent.ts` tells it something, then `node agent.ts "What do I like 
 
 Everything lives in `./.bettermemory/`, past messages included, so add it to `.gitignore`. On Vercel, Netlify or Lambda, pass `storage: postgres(...)` or `sqlite(...)`: local files do not last there.
 
-> [!NOTE]
-> bettermemory is not on npm yet, so the install line above works only after the first release. Until then, build it from a [clone](https://github.com/better-memory/bettermemory) (`pnpm install && pnpm build`) and install `packages/bettermemory` by path. It needs Node 22 or later, and AI SDK 7, `@anthropic-ai/claude-agent-sdk` 0.3.332 or `@openai/agents` 0.22 or later for the adapters.
-
 ## Harnesses
 
 | Harness           | Entry point                                             | Setup                                           |
