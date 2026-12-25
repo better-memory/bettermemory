@@ -17,4 +17,11 @@ permissions:
   tsdown:
     skills: false
 overrides:
+  "mysql2@<3.25.0": ^3.25.0
+  "tar@<8.0.2": ^8.0.2
+  "cross-spawn@>=7.0.0 <7.1.1": ^7.1.1
+  "effect@<3.22.1": ^3.22.1
+  "undici@>=8.0.0 <8.12.2": ^8.12.2
+  "minimatch@>=7.0.0 <11.0.10": ^11.0.10
+  "esbuild@<0.25.0": ^0.25.0
   "@prisma/adapter-better-sqlite3>better-sqlite3": 13.1.1
