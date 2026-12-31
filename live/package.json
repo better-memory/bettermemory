@@ -6,12 +6,12 @@
     "typecheck": "tsc -p tsconfig.json"
   },
   "dependencies": {
-    "@ai-sdk/openai": "4.0.125",
-    "@anthropic-ai/claude-agent-sdk": "0.3.332",
-    "@anthropic-ai/sdk": "1.14.0",
-    "@modelcontextprotocol/sdk": "1.32.2",
-    "@openai/agents": "0.22.0",
-    "ai": "7.0.184",
+    "@ai-sdk/openai": "4.0.144",
+    "@anthropic-ai/claude-agent-sdk": "0.3.358",
+    "@anthropic-ai/sdk": "1.25.0",
+    "@modelcontextprotocol/sdk": "1.32.3",
+    "@openai/agents": "0.25.0",
+    "ai": "7.1.20",
     "@bettermemory/core": "workspace:*",
     "zod": "4.6.7"
   }
